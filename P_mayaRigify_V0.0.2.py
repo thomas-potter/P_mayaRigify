@@ -179,6 +179,7 @@ class P_mayaRigify(object):
 	
 	def duplicateJoints(self):
 		jointNameSpace = '_JNT'
+		
 		upperArmJoint = self.findUpperarm()
 		armChain = self.getArmChain(upperArmJoint)
 		armChain_IK = []
